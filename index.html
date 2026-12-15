@@ -1,94 +1,225 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#090a0c">
-  <title>The Wrist Club | Modern Luxury Watches</title>
-  <style>
-    :root{--bg:#090a0c;--panel:#121418;--gold:#c9a96e;--muted:#a8a8a8;--white:#f5f2ec}
-    *{box-sizing:border-box} html{scroll-behavior:smooth}
-    body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif}
-    a{color:inherit;text-decoration:none}
-    .topbar{padding:13px 5%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #252525;position:sticky;top:0;background:#090a0cf2;backdrop-filter:blur(12px);z-index:5}
-    .brand{font-size:15px;letter-spacing:4px;font-weight:700}.brand span{color:var(--gold)}
-    nav{display:flex;gap:24px;color:#d0d0d0;font-size:12px;letter-spacing:1px}
-    .hero{min-height:560px;padding:90px 7%;display:flex;align-items:center;background:linear-gradient(90deg,#090a0c 0%,#090a0cdd 42%,#090a0c22 100%),url('https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=1800&q=85') center/cover}
-    .hero-inner{max-width:580px}.eyebrow{color:var(--gold);letter-spacing:4px;font-size:11px;text-transform:uppercase}
-    h1{font-family:Georgia,serif;font-size:clamp(44px,7vw,82px);line-height:1.02;font-weight:400;margin:18px 0}
-    h1 em{color:var(--gold);font-style:normal}.hero p{color:#c5c5c5;line-height:1.8;max-width:430px;font-size:14px}
-    .btn{display:inline-block;margin-top:22px;padding:15px 24px;background:var(--gold);color:#111;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;border:0;cursor:pointer}
-    .section{padding:76px 6%}.section-head{text-align:center;margin-bottom:38px}.section-head h2{font:400 38px Georgia,serif;margin:12px 0}.section-head p{color:var(--muted);font-size:13px}
-    .products{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;max-width:1180px;margin:auto}
-    .product{background:var(--panel);border:1px solid #25282c;padding:12px;transition:transform .2s,border-color .2s}.product:hover{transform:translateY(-4px);border-color:#806b48}
-    .product img{width:100%;height:290px;object-fit:cover;background:#1a1b1d;display:block}
-    .product-info{padding:17px 5px 8px}.tag{font-size:9px;letter-spacing:2px;color:var(--gold);text-transform:uppercase}
-    .product h3{font:400 21px Georgia,serif;margin:9px 0}.price{color:#eee;font-size:14px}.product .btn{width:100%;text-align:center;margin-top:16px}
-    .note{max-width:850px;margin:30px auto 0;text-align:center;color:#999;font-size:11px;line-height:1.7}
-    .story{background:#111317;padding:65px 8%;text-align:center}.story h2{font:400 34px Georgia,serif}.story p{max-width:650px;margin:15px auto;color:#aaa;line-height:1.8;font-size:14px}
-    footer{padding:30px 6%;border-top:1px solid #252525;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:#999;font-size:11px;letter-spacing:1px}
-    .float-wa{position:fixed;right:18px;bottom:18px;background:#1eaa62;color:white;border-radius:30px;padding:14px 18px;font-size:12px;font-weight:bold;box-shadow:0 5px 25px #0008;z-index:6}
-    @media(max-width:800px){.products{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{min-height:500px;padding:70px 7%;background-position:58% center}}
-    @media(max-width:540px){nav{gap:12px;font-size:10px}.brand{font-size:12px;letter-spacing:2px}.products{grid-template-columns:1fr 1fr;gap:10px}.product{padding:8px}.product img{height:190px}.product-info{padding:12px 3px 5px}.product h3{font-size:16px}.price{font-size:12px}.product .btn{padding:12px 5px;font-size:9px;letter-spacing:1px}.section{padding:55px 4%}.hero{min-height:460px}.story{padding:50px 7%}}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090a0c">
+<title>The Wrist Club | Modern Luxury Watches</title>
+<style>
+:root{--bg:#090a0c;--panel:#121418;--gold:#c9a96e;--muted:#a8a8a8;--white:#f5f2ec}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}
+.topbar{padding:13px 5%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #252525;position:sticky;top:0;background:#090a0cf2;backdrop-filter:blur(12px);z-index:5}
+.brand{font-size:15px;letter-spacing:4px;font-weight:700}.brand span{color:var(--gold)}
+nav{display:flex;gap:24px;color:#d0d0d0;font-size:12px;letter-spacing:1px;align-items:center}
+.small-btn{background:transparent;color:var(--gold);border:1px solid #806b48;padding:9px 12px;cursor:pointer}
+.hero{min-height:560px;padding:90px 7%;display:flex;align-items:center;background:linear-gradient(90deg,#090a0c 0%,#090a0cdd 42%,#090a0c22 100%),url('https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=1800&q=85') center/cover}
+.hero-inner{max-width:580px}.eyebrow{color:var(--gold);letter-spacing:4px;font-size:11px;text-transform:uppercase}
+h1{font-family:Georgia,serif;font-size:clamp(44px,7vw,82px);line-height:1.02;font-weight:400;margin:18px 0}
+h1 em{color:var(--gold);font-style:normal}.hero p{color:#c5c5c5;line-height:1.8;max-width:430px;font-size:14px}
+.btn{display:inline-block;margin-top:22px;padding:15px 24px;background:var(--gold);color:#111;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;border:0;cursor:pointer}
+.section{padding:76px 6%}.section-head{text-align:center;margin-bottom:38px}.section-head h2{font:400 38px Georgia,serif;margin:12px 0}.section-head p{color:var(--muted);font-size:13px}
+.products{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;max-width:1180px;margin:auto}
+.product{background:var(--panel);border:1px solid #25282c;padding:12px;transition:transform .2s,border-color .2s}.product:hover{transform:translateY(-4px);border-color:#806b48}
+.product img{width:100%;height:290px;object-fit:cover;background:#1a1b1d;display:block}
+.product-info{padding:17px 5px 8px}.tag{font-size:9px;letter-spacing:2px;color:var(--gold);text-transform:uppercase}
+.product h3{font:400 21px Georgia,serif;margin:9px 0}.price{color:#eee;font-size:14px}.product .btn{width:100%;text-align:center;margin-top:16px}
+.note{max-width:850px;margin:30px auto 0;text-align:center;color:#999;font-size:11px;line-height:1.7}
+.story{background:#111317;padding:65px 8%;text-align:center}.story h2{font:400 34px Georgia,serif}.story p{max-width:650px;margin:15px auto;color:#aaa;line-height:1.8;font-size:14px}
+footer{padding:30px 6%;border-top:1px solid #252525;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:#999;font-size:11px;letter-spacing:1px}
+.float-wa{position:fixed;right:18px;bottom:18px;background:#1eaa62;color:white;border-radius:30px;padding:14px 18px;font-size:12px;font-weight:bold;box-shadow:0 5px 25px #0008;z-index:6}
+#adminPanel{display:none;background:#15171b;border:1px solid #806b48;margin:24px auto;padding:20px;max-width:900px}
+#adminPanel h2{font-family:Georgia,serif;font-weight:400}
+.admin-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#adminPanel input{width:100%;padding:12px;background:#090a0c;border:1px solid #444;color:white;margin-top:5px}
+#adminPanel label{font-size:12px;color:#ccc}
+.admin-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.admin-actions button,.edit-btn,.delete-btn{padding:10px 14px;border:0;cursor:pointer}
+.admin-actions button{background:var(--gold);color:#111;font-weight:bold}
+.edit-btn{background:#c9a96e;color:#111}.delete-btn{background:#8e3434;color:white}
+#status{font-size:13px;color:#d8bd8e;min-height:20px;margin-top:10px}
+#loginBox{display:none;margin-top:14px;max-width:420px}
+#loginBox input{margin-bottom:10px}
+@media(max-width:800px){.products{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{min-height:500px;padding:70px 7%;background-position:58% center}}
+@media(max-width:540px){nav{gap:10px;font-size:10px}.brand{font-size:12px;letter-spacing:2px}.products{grid-template-columns:1fr 1fr;gap:10px}.product{padding:8px}.product img{height:190px}.product-info{padding:12px 3px 5px}.product h3{font-size:16px}.price{font-size:12px}.product .btn{padding:12px 5px;font-size:9px;letter-spacing:1px}.section{padding:55px 4%}.hero{min-height:460px}.story{padding:50px 7%}.admin-grid{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="#">THE <span>WRIST</span> CLUB</a>
-    <nav><a href="#home">HOME</a><a href="#collection">COLLECTION</a><a href="#about">ABOUT</a></nav>
-  </header>
+<header class="topbar">
+<a class="brand" href="#">THE <span>WRIST</span> CLUB</a>
+<nav><a href="#home">HOME</a><a href="#collection">COLLECTION</a><a href="#about">ABOUT</a><button class="small-btn" id="adminToggle">ADMIN</button></nav>
+</header>
+<main>
+<section class="hero" id="home"><div class="hero-inner">
+<div class="eyebrow">A statement in every second</div>
+<h1>TIMELESS STYLE.<br><em>MODERN LUXURY.</em></h1>
+<p>Discover watches that bring confidence to every moment. Find the piece that fits your style.</p>
+<a class="btn" href="#collection">Explore collection</a>
+</div></section>
+<section class="section" id="collection">
+<div class="section-head"><div class="eyebrow">The collection</div><h2>Find Your Signature</h2><p>Choose your favourite watch and order with us on WhatsApp.</p></div>
+<div class="products" id="productGrid"><p>Loading watches...</p></div>
+<p class="note">Please confirm stock, final price, delivery charges, warranty and return terms before placing an order.</p>
+</section>
+<section id="adminPanel">
+<h2>THE WRIST CLUB — ADMIN</h2>
+<div id="loggedOut">
+<p>Sign in with your admin email and password.</p>
+<div id="loginBox">
+<label>Email<input id="adminEmail" type="email" autocomplete="username" placeholder="Admin email"></label>
+<label>Password<input id="adminPassword" type="password" autocomplete="current-password" placeholder="Password"></label>
+<div class="admin-actions"><button id="loginBtn">Login</button></div>
+</div>
+</div>
+<div id="loggedIn" style="display:none">
+<p id="adminWelcome">You are logged in.</p>
+<form id="productForm">
+<input type="hidden" id="productId">
+<div class="admin-grid">
+<label>Product name<input id="pName" required maxlength="80" placeholder="Watch name"></label>
+<label>Price (example: ₹2,499)<input id="pPrice" required maxlength="30" placeholder="₹2,499"></label>
+<label>Category / tag<input id="pTag" maxlength="50" placeholder="Classic collection"></label>
+<label>Stock<input id="pStock" type="number" min="0" step="1" value="1" required></label>
+<label style="grid-column:1/-1">Photo URL<input id="pImage" type="url" required placeholder="https://..."></label>
+</div>
+<div class="admin-actions"><button type="submit" id="saveProduct">Add product</button><button type="button" id="clearForm">Clear form</button><button type="button" id="logoutBtn">Logout</button></div>
+</form>
+<p>To change a product, tap Edit. To remove it, tap Delete.</p>
+</div>
+<div id="status" role="status"></div>
+</section>
+<section class="story" id="about"><div class="eyebrow">Our point of view</div><h2>Made for Your Moments</h2>
+<p>The Wrist Club is about personal style and the details that make every moment feel special. Explore the collection and message us for availability and ordering help.</p>
+<a class="btn" href="https://wa.me/919118321413?text=Hello%20The%20Wrist%20Club%2C%20I%20want%20to%20know%20more%20about%20your%20watches.">Chat with us</a>
+</section>
+</main>
+<footer><span>© <span id="year"></span> THE WRIST CLUB</span><span>TIMELESS STYLE. MODERN LUXURY.</span></footer>
+<a class="float-wa" href="https://wa.me/919118321413?text=Hello%20The%20Wrist%20Club%2C%20I%20want%20to%20see%20your%20watch%20collection." target="_blank" rel="noopener">WhatsApp Us</a>
 
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-inner">
-        <div class="eyebrow">A statement in every second</div>
-        <h1>TIMELESS STYLE.<br><em>MODERN LUXURY.</em></h1>
-        <p>Discover watches that bring confidence to every moment. Find the piece that fits your style.</p>
-        <a class="btn" href="#collection">Explore collection</a>
-      </div>
-    </section>
+<!-- Firebase web SDK -->
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script>
+const firebaseConfig = {
+  apiKey: "AIzaSyBcmLKNfbg9lL_yPheH_WKeHqfiCFnxwNw",
+  authDomain: "the-wrist-club.firebaseapp.com",
+  projectId: "the-wrist-club",
+  storageBucket: "the-wrist-club.firebasestorage.app",
+  messagingSenderId: "57101092311",
+  appId: "1:57101092311:web:4a87f0fce861551873b792",
+  measurementId: "G-MGQN5P17R0"
+};
+firebase.initializeApp(firebaseConfig);
+const auth = firebase.auth();
+const db = firebase.firestore();
+const grid = document.getElementById("productGrid");
+const panel = document.getElementById("adminPanel");
+const statusBox = document.getElementById("status");
+let productsCache = [];
 
-    <section class="section" id="collection">
-      <div class="section-head">
-        <div class="eyebrow">The collection</div>
-        <h2>Find Your Signature</h2>
-        <p>Choose your favourite watch and order with us on WhatsApp.</p>
-      </div>
-      <div class="products" id="productGrid"></div>
-      <p class="note">Product names, prices and photos shown here are sample content. Please confirm stock, final price, delivery charges, warranty and return terms with your reseller before accepting an order.</p>
-    </section>
-
-    <section class="story" id="about">
-      <div class="eyebrow">Our point of view</div>
-      <h2>Made for Your Moments</h2>
-      <p>The Wrist Club is about personal style and the details that make every moment feel special. Explore the collection and message us for availability and ordering help.</p>
-      <a class="btn" href="https://wa.me/919118321413?text=Hello%20The%20Wrist%20Club%2C%20I%20want%20to%20know%20more%20about%20your%20watches.">Chat with us</a>
-    </section>
-  </main>
-
-  <footer><span>© <span id="year"></span> THE WRIST CLUB</span><span>TIMELESS STYLE. MODERN LUXURY.</span></footer>
-  <a class="float-wa" href="https://wa.me/919118321413?text=Hello%20The%20Wrist%20Club%2C%20I%20want%20to%20see%20your%20watch%20collection." target="_blank" rel="noopener">WhatsApp Us</a>
-
-  <script>
-    // EDIT THESE SAMPLE PRODUCTS. Replace names, prices and photo URLs with your real products.
-    const products = [
-      {name:"Midnight Classic", price:"₹2,499", tag:"Classic collection", image:"https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85"},
-      {name:"Silver Horizon", price:"₹2,999", tag:"Modern collection", image:"https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=900&q=85"},
-      {name:"The Executive", price:"₹3,499", tag:"Signature collection", image:"https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=900&q=85"},
-      {name:"Golden Hour", price:"₹2,799", tag:"Statement collection", image:"https://images.unsplash.com/photo-1547996160-81dfa63595aa?auto=format&fit=crop&w=900&q=85"},
-      {name:"Urban Steel", price:"₹2,299", tag:"Everyday collection", image:"https://images.unsplash.com/photo-1619134778706-7015533a6150?auto=format&fit=crop&w=900&q=85"},
-      {name:"Noir Edition", price:"₹3,999", tag:"Premium collection", image:"https://images.unsplash.com/photo-1434056886845-dac89ffe9b56?auto=format&fit=crop&w=900&q=85"}
-    ];
-    const grid = document.getElementById("productGrid");
-    products.forEach((p) => {
+document.getElementById("year").textContent = new Date().getFullYear();
+document.getElementById("adminToggle").addEventListener("click", () => {
+  panel.style.display = panel.style.display === "block" ? "none" : "block";
+  panel.scrollIntoView({behavior:"smooth", block:"start"});
+  document.getElementById("loginBox").style.display = auth.currentUser ? "none" : "block";
+});
+function showStatus(message){ statusBox.textContent = message; }
+function makeText(tag, text, className){
+  const el = document.createElement(tag); el.textContent = text || "";
+  if(className) el.className = className; return el;
+}
+function renderProducts(items){
+  grid.replaceChildren();
+  if(!items.length){ grid.append(makeText("p","No watches added yet.")); return; }
+  items.forEach((p) => {
+    const card = document.createElement("article"); card.className = "product";
+    const img = document.createElement("img"); img.src = p.image || ""; img.alt = p.name || "Watch"; img.loading = "lazy";
+    const info = document.createElement("div"); info.className = "product-info";
+    info.append(makeText("div",p.tag || "The collection","tag"));
+    info.append(makeText("h3",p.name || "Watch"));
+    info.append(makeText("div",p.price || "Price on request","price"));
+    if(Number(p.stock) <= 0){ info.append(makeText("p","Currently out of stock")); }
+    else {
       const message = `Hello The Wrist Club! I want to order:\nWatch: ${p.name}\nListed price: ${p.price}\nPlease confirm availability, delivery charges and payment options.`;
-      const link = "https://wa.me/919118321413?text=" + encodeURIComponent(message);
-      const card = document.createElement("article");
-      card.className = "product";
-      card.innerHTML = `<img src="${p.image}" alt="${p.name}" loading="lazy"><div class="product-info"><div class="tag">${p.tag}</div><h3>${p.name}</h3><div class="price">${p.price}</div><a class="btn" href="${link}" target="_blank" rel="noopener">Buy Now on WhatsApp</a></div>`;
-      grid.appendChild(card);
-    });
-    document.getElementById("year").textContent = new Date().getFullYear();
-  </script>
+      const link = document.createElement("a"); link.className="btn"; link.href="https://wa.me/919118321413?text="+encodeURIComponent(message);
+      link.target="_blank"; link.rel="noopener"; link.textContent="Buy Now on WhatsApp"; info.append(link);
+    }
+    if(auth.currentUser){
+      const actions=document.createElement("div"); actions.className="admin-actions";
+      const edit=document.createElement("button"); edit.type="button"; edit.className="edit-btn"; edit.textContent="Edit";
+      edit.addEventListener("click",()=>fillForm(p.id,p));
+      const del=document.createElement("button"); del.type="button"; del.className="delete-btn"; del.textContent="Delete";
+      del.addEventListener("click",()=>deleteProduct(p.id));
+      actions.append(edit,del); info.append(actions);
+    }
+    card.append(img,info); grid.append(card);
+  });
+}
+db.collection("products").onSnapshot((snapshot)=>{
+  productsCache=snapshot.docs.map(doc=>({id:doc.id,...doc.data()}));
+  renderProducts(productsCache);
+},(error)=>{ console.error(error); grid.replaceChildren(makeText("p","Could not load products. Please try again later.")); });
+
+document.getElementById("adminToggle").addEventListener("click",()=>{});
+auth.onAuthStateChanged((user)=>{
+  document.getElementById("loggedOut").style.display=user?"none":"block";
+  document.getElementById("loggedIn").style.display=user?"block":"none";
+  document.getElementById("loginBox").style.display=user?"none":"block";
+  if(user){document.getElementById("adminWelcome").textContent="Logged in as "+user.email;showStatus("Admin login successful.");}
+  else {showStatus("");}
+  renderProducts(productsCache);
+});
+document.getElementById("loginBtn").addEventListener("click",async()=>{
+  const email=document.getElementById("adminEmail").value.trim();
+  const password=document.getElementById("adminPassword").value;
+  if(!email || !password){showStatus("Enter your email and password.");return;}
+  try{await auth.signInWithEmailAndPassword(email,password);document.getElementById("adminPassword").value="";}
+  catch(e){showStatus("Login failed: "+e.message);}
+});
+document.getElementById("logoutBtn").addEventListener("click",()=>auth.signOut());
+function fillForm(id,p){
+  document.getElementById("productId").value=id;
+  document.getElementById("pName").value=p.name||"";
+  document.getElementById("pPrice").value=p.price||"";
+  document.getElementById("pTag").value=p.tag||"";
+  document.getElementById("pStock").value=Number.isFinite(Number(p.stock))?p.stock:1;
+  document.getElementById("pImage").value=p.image||"";
+  document.getElementById("saveProduct").textContent="Save changes";
+  document.getElementById("adminPanel").scrollIntoView({behavior:"smooth"});
+}
+function clearForm(){
+  document.getElementById("productForm").reset();
+  document.getElementById("productId").value="";
+  document.getElementById("pStock").value=1;
+  document.getElementById("saveProduct").textContent="Add product";
+}
+document.getElementById("clearForm").addEventListener("click",clearForm);
+document.getElementById("productForm").addEventListener("submit",async(e)=>{
+  e.preventDefault();
+  if(!auth.currentUser){showStatus("Please log in first.");return;}
+  const id=document.getElementById("productId").value;
+  const product={
+    name:document.getElementById("pName").value.trim(),
+    price:document.getElementById("pPrice").value.trim(),
+    tag:document.getElementById("pTag").value.trim(),
+    stock:Number(document.getElementById("pStock").value),
+    image:document.getElementById("pImage").value.trim(),
+    updatedAt:firebase.firestore.FieldValue.serverTimestamp()
+  };
+  if(!product.name || !product.price || !product.image || !Number.isInteger(product.stock) || product.stock<0){showStatus("Please check all fields.");return;}
+  try{
+    if(id){await db.collection("products").doc(id).update(product);showStatus("Product updated.");}
+    else {product.createdAt=firebase.firestore.FieldValue.serverTimestamp();await db.collection("products").add(product);showStatus("Product added.");}
+    clearForm();
+  }catch(err){showStatus("Could not save product: "+err.message);}
+});
+async function deleteProduct(id){
+  if(!auth.currentUser || !confirm("Delete this product?")) return;
+  try{await db.collection("products").doc(id).delete();showStatus("Product deleted.");}
+  catch(err){showStatus("Could not delete product: "+err.message);}
+}
+</script>
 </body>
 </html>
