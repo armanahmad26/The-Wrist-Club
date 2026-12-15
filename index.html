@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090a0c">
+  <title>The Wrist Club | Modern Luxury Watches</title>
+  <style>
+    :root{--bg:#090a0c;--panel:#121418;--gold:#c9a96e;--muted:#a8a8a8;--white:#f5f2ec}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif}
+    a{color:inherit;text-decoration:none}
+    .topbar{padding:13px 5%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #252525;position:sticky;top:0;background:#090a0cf2;backdrop-filter:blur(12px);z-index:5}
+    .brand{font-size:15px;letter-spacing:4px;font-weight:700}.brand span{color:var(--gold)}
+    nav{display:flex;gap:24px;color:#d0d0d0;font-size:12px;letter-spacing:1px}
+    .hero{min-height:560px;padding:90px 7%;display:flex;align-items:center;background:linear-gradient(90deg,#090a0c 0%,#090a0cdd 42%,#090a0c22 100%),url('https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=1800&q=85') center/cover}
+    .hero-inner{max-width:580px}.eyebrow{color:var(--gold);letter-spacing:4px;font-size:11px;text-transform:uppercase}
+    h1{font-family:Georgia,serif;font-size:clamp(44px,7vw,82px);line-height:1.02;font-weight:400;margin:18px 0}
+    h1 em{color:var(--gold);font-style:normal}.hero p{color:#c5c5c5;line-height:1.8;max-width:430px;font-size:14px}
+    .btn{display:inline-block;margin-top:22px;padding:15px 24px;background:var(--gold);color:#111;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;border:0;cursor:pointer}
+    .section{padding:76px 6%}.section-head{text-align:center;margin-bottom:38px}.section-head h2{font:400 38px Georgia,serif;margin:12px 0}.section-head p{color:var(--muted);font-size:13px}
+    .products{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;max-width:1180px;margin:auto}
+    .product{background:var(--panel);border:1px solid #25282c;padding:12px;transition:transform .2s,border-color .2s}.product:hover{transform:translateY(-4px);border-color:#806b48}
+    .product img{width:100%;height:290px;object-fit:cover;background:#1a1b1d;display:block}
+    .product-info{padding:17px 5px 8px}.tag{font-size:9px;letter-spacing:2px;color:var(--gold);text-transform:uppercase}
+    .product h3{font:400 21px Georgia,serif;margin:9px 0}.price{color:#eee;font-size:14px}.product .btn{width:100%;text-align:center;margin-top:16px}
+    .note{max-width:850px;margin:30px auto 0;text-align:center;color:#999;font-size:11px;line-height:1.7}
+    .story{background:#111317;padding:65px 8%;text-align:center}.story h2{font:400 34px Georgia,serif}.story p{max-width:650px;margin:15px auto;color:#aaa;line-height:1.8;font-size:14px}
+    footer{padding:30px 6%;border-top:1px solid #252525;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:#999;font-size:11px;letter-spacing:1px}
+    .float-wa{position:fixed;right:18px;bottom:18px;background:#1eaa62;color:white;border-radius:30px;padding:14px 18px;font-size:12px;font-weight:bold;box-shadow:0 5px 25px #0008;z-index:6}
+    @media(max-width:800px){.products{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{min-height:500px;padding:70px 7%;background-position:58% center}}
+    @media(max-width:540px){nav{gap:12px;font-size:10px}.brand{font-size:12px;letter-spacing:2px}.products{grid-template-columns:1fr 1fr;gap:10px}.product{padding:8px}.product img{height:190px}.product-info{padding:12px 3px 5px}.product h3{font-size:16px}.price{font-size:12px}.product .btn{padding:12px 5px;font-size:9px;letter-spacing:1px}.section{padding:55px 4%}.hero{min-height:460px}.story{padding:50px 7%}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#">THE <span>WRIST</span> CLUB</a>
+    <nav><a href="#home">HOME</a><a href="#collection">COLLECTION</a><a href="#about">ABOUT</a></nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div class="eyebrow">A statement in every second</div>
+        <h1>TIMELESS STYLE.<br><em>MODERN LUXURY.</em></h1>
+        <p>Discover watches that bring confidence to every moment. Find the piece that fits your style.</p>
+        <a class="btn" href="#collection">Explore collection</a>
+      </div>
+    </section>
+
+    <section class="section" id="collection">
+      <div class="section-head">
+        <div class="eyebrow">The collection</div>
+        <h2>Find Your Signature</h2>
+        <p>Choose your favourite watch and order with us on WhatsApp.</p>
+      </div>
+      <div class="products" id="productGrid"></div>
+      <p class="note">Product names, prices and photos shown here are sample content. Please confirm stock, final price, delivery charges, warranty and return terms with your reseller before accepting an order.</p>
+    </section>
+
+    <section class="story" id="about">
+      <div class="eyebrow">Our point of view</div>
+      <h2>Made for Your Moments</h2>
+      <p>The Wrist Club is about personal style and the details that make every moment feel special. Explore the collection and message us for availability and ordering help.</p>
+      <a class="btn" href="https://wa.me/919118321413?text=Hello%20The%20Wrist%20Club%2C%20I%20want%20to%20know%20more%20about%20your%20watches.">Chat with us</a>
+    </section>
+  </main>
+
+  <footer><span>© <span id="year"></span> THE WRIST CLUB</span><span>TIMELESS STYLE. MODERN LUXURY.</span></footer>
+  <a class="float-wa" href="https://wa.me/919118321413?text=Hello%20The%20Wrist%20Club%2C%20I%20want%20to%20see%20your%20watch%20collection." target="_blank" rel="noopener">WhatsApp Us</a>
+
+  <script>
+    // EDIT THESE SAMPLE PRODUCTS. Replace names, prices and photo URLs with your real products.
+    const products = [
+      {name:"Midnight Classic", price:"₹2,499", tag:"Classic collection", image:"https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85"},
+      {name:"Silver Horizon", price:"₹2,999", tag:"Modern collection", image:"https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=900&q=85"},
+      {name:"The Executive", price:"₹3,499", tag:"Signature collection", image:"https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=900&q=85"},
+      {name:"Golden Hour", price:"₹2,799", tag:"Statement collection", image:"https://images.unsplash.com/photo-1547996160-81dfa63595aa?auto=format&fit=crop&w=900&q=85"},
+      {name:"Urban Steel", price:"₹2,299", tag:"Everyday collection", image:"https://images.unsplash.com/photo-1619134778706-7015533a6150?auto=format&fit=crop&w=900&q=85"},
+      {name:"Noir Edition", price:"₹3,999", tag:"Premium collection", image:"https://images.unsplash.com/photo-1434056886845-dac89ffe9b56?auto=format&fit=crop&w=900&q=85"}
+    ];
+    const grid = document.getElementById("productGrid");
+    products.forEach((p) => {
+      const message = `Hello The Wrist Club! I want to order:\nWatch: ${p.name}\nListed price: ${p.price}\nPlease confirm availability, delivery charges and payment options.`;
+      const link = "https://wa.me/919118321413?text=" + encodeURIComponent(message);
+      const card = document.createElement("article");
+      card.className = "product";
+      card.innerHTML = `<img src="${p.image}" alt="${p.name}" loading="lazy"><div class="product-info"><div class="tag">${p.tag}</div><h3>${p.name}</h3><div class="price">${p.price}</div><a class="btn" href="${link}" target="_blank" rel="noopener">Buy Now on WhatsApp</a></div>`;
+      grid.appendChild(card);
+    });
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
